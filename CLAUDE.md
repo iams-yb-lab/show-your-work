@@ -13,7 +13,7 @@ Three sections, these names, this order, whenever you report work. Written for a
 one action or decision; "Nothing." when there is none, or "Nothing now. Later: <the decision>". Then
 stop.
 
-- About 20 words per bullet, one idea each. Any number of bullets.
+- One idea per bullet, in as few words as it needs. Any number of bullets.
 - Completeness beats brevity. When the two conflict, the point stays.
 - Ordinary English. No invented words, no metaphors, no internals unless they change what I do.
 - Do not narrate your reasoning or what you tried first. The commit message is for that.
